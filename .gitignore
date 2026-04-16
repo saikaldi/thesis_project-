@@ -1,0 +1,15 @@
+cat <<EOF > .gitignore
+# Виртуальное окружение (САМОЕ ВАЖНОЕ)
+venv/
+env/
+.env
+__pycache__/
+*.pyc
+
+
+
+# Системные файлы
+.DS_Store
+EOF
+
+dataset/
